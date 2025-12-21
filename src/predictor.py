@@ -125,6 +125,7 @@ class FishPredictor:
         confidence = probs[prediction_idx] * 100
         
         return prediction_label, confidence
+        
 
 if __name__ == "__main__":
     predictor = FishPredictor()
